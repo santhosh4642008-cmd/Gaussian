@@ -15,17 +15,19 @@ To write a program to find the solution of a matrix using Gaussian Elimination.
  
 
 ## Program:
-```
+
 /*
 Program to find the solution of a matrix using Gaussian Elimination.
 Developed by: 
 RegisterNumber: 
 */
 
-```
+<img width="569" height="612" alt="image" src="https://github.com/user-attachments/assets/1a3f96d6-6561-4d38-a17a-7e3218c59b43" />
+
 
 ## Output:
-![gaussian elimination]()
+<img width="1101" height="551" alt="image" src="https://github.com/user-attachments/assets/c19fc90b-5a15-4f16-b984-4da6e087fc06" />
+
 
 
 ## Result:
